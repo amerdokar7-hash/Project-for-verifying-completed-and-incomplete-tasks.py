@@ -1,5 +1,14 @@
 # Project-for-verifying-completed-and-incomplete-tasks.py
 This is a preliminary draft for a project to verify completed and incomplete tasks.py
+
+# Task Verifying Project
+This project helps you check which tasks you have completed and which you haven't.
+
+## How to use
+- Enter your tasks separated by commas.
+- For each task, answer YES or NO.
+- The program will classify tasks into completed and not completed.
+
 .
 .
 tasks = input("Enter your tasks for today separated by comma: ").split(", ")
